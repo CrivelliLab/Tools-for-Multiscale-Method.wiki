@@ -7,10 +7,15 @@ http://www.bevanlab.biochem.vt.edu/Pages/Personal/justin/gmx-tutorials/complex/0
 download 1n6h.pdb which is found on https://www.rcsb.org/structure/1n6h
 * cp 1n6h.pdb 1n6h_clean.pdb
 * grep GNP 1n6h_clean.pdb > GNP.pdb
+
 For example: “HETATM” 
+
 grep -v "HETATM" 1n6h_clean.pdb > AA.pdb
+
 Made AA.pdb that did not include “HETATM” 
+
 1n6h_clean.pdb was renamed 1n6h_dirty.pdb
+
 removed 1n6h_clean.pdb
 AA.pdb was renamed 1n6h_clean.pdb
 removed AA.pdb
