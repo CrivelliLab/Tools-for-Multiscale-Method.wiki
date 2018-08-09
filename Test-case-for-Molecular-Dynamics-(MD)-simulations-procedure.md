@@ -1,1 +1,1 @@
-The procedure to run simulation by using GROMACS
+The procedure to run simulations by using GROMACS
