@@ -1,1 +1,0 @@
-The procedure to run simulations by using GROMACS
