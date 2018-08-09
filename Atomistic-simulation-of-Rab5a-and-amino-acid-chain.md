@@ -1,12 +1,12 @@
-Atomistic simulation of Rab5a
+## Atomistic simulation of Rab5a
 Materials: GROMACS, CORI, PDB (www.rcsb.org)
 
 If stuck from steps below, follow steps from link: 
 http://www.bevanlab.biochem.vt.edu/Pages/Personal/justin/gmx-tutorials/complex/01_pdb2gmx.html
 
 download 1n6h.pdb which is found on https://www.rcsb.org/structure/1n6h
-cp 1n6h.pdb 1n6h_clean.pdb
-grep GNP 1n6h_clean.pdb > GNP.pdb
+* cp 1n6h.pdb 1n6h_clean.pdb
+* grep GNP 1n6h_clean.pdb > GNP.pdb
 For example: “HETATM” 
 grep -v "HETATM" 1n6h_clean.pdb > AA.pdb
 Made AA.pdb that did not include “HETATM” 
